@@ -160,7 +160,7 @@ def run_ball_detection(source: str, device: str) -> Iterator[np.ndarray]:
 
     slicer = sv.InferenceSlicer(
         callback=callback,
-        overlap_filter_strategy=sv.OverlapFilter.NONE,
+        overlap_filter=sv.OverlapFilter.NONE,
         slice_wh=(640, 640),
     )
 

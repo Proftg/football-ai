@@ -86,7 +86,7 @@ def player_stats(positions, team_votes, fps):
     rows = []
     for tid, track in positions.items():
         team = Counter(team_votes[tid]).most_common(1)[0][0]
-        sampled = np.array([(f, x, y) for f, x, y in track])[::stride]
+        sampled = np.array(track)[::stride]
         dist_m = 0.0
         if len(sampled) > 1:
             dist_m = np.linalg.norm(
